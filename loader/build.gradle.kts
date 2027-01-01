@@ -39,7 +39,7 @@ dependencies {
     bundled("com.github.Brendan-Black.black-java:lib:1.3.7")
     bundled("com.github.Brendan-Black:TypedString:1.0.0")
     bundled("com.github.Brendan-Black.Version:Black:1.0.0")
-    errorprone("com.google.errorprone:error_prone_core:2.52.0")
+    errorprone("com.google.errorprone:error_prone_core:2.54.0")
     errorprone("com.uber.nullaway:nullaway:0.14.3")
 }
 
