@@ -23,7 +23,7 @@ dependencies {
     compileOnly(project(":api"))
     graft(project(":loader"))
     errorprone("com.google.errorprone:error_prone_core:2.52.0")
-    errorprone("com.uber.nullaway:nullaway:0.14.3")
+    errorprone("com.uber.nullaway:nullaway:0.14.4")
 }
 
 // The IDE (Eclipse model, as VS Code imports it) shows compile-only project dependencies to test code only; this shows the API to src/ too.

@@ -40,7 +40,7 @@ dependencies {
     bundled("com.github.Brendan-Black:TypedString:1.0.0")
     bundled("com.github.Brendan-Black.Version:Black:1.0.0")
     errorprone("com.google.errorprone:error_prone_core:2.52.0")
-    errorprone("com.uber.nullaway:nullaway:0.14.3")
+    errorprone("com.uber.nullaway:nullaway:0.14.4")
 }
 
 // The sources keep a plain-javac layout: src/, resources/ and test/.
