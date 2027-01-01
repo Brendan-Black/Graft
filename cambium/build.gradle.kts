@@ -51,7 +51,7 @@ dependencies {
     compileOnly("net.fabricmc.fabric-api:fabric-creative-tab-api-v1:5.0.22+fcdff87f5d")
     compileOnly("net.fabricmc.fabric-api:fabric-key-mapping-api-v1:2.0.8+3434d6d95d")
     errorprone("com.google.errorprone:error_prone_core:2.52.0")
-    errorprone("com.uber.nullaway:nullaway:0.14.3")
+    errorprone("com.uber.nullaway:nullaway:0.14.4")
 }
 
 sourceSets {

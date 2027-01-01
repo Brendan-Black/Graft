@@ -48,7 +48,7 @@ dependencies {
     compileOnly("net.neoforged:mergetool:2.0.7:api") { isTransitive = false } // NeoForge's Dist
     compileOnly("org.apache.maven:maven-artifact:3.10.0") { isTransitive = false } // mod versions
     errorprone("com.google.errorprone:error_prone_core:2.52.0")
-    errorprone("com.uber.nullaway:nullaway:0.14.3")
+    errorprone("com.uber.nullaway:nullaway:0.14.4")
 }
 
 sourceSets {
